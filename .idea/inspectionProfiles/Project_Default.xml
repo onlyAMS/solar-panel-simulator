@@ -1,0 +1,36 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="face_alignment" />
+          <option value="filelock" />
+          <option value="fsspec" />
+          <option value="ImageIO" />
+          <option value="ipywidgets" />
+          <option value="joblib" />
+          <option value="jupyter" />
+          <option value="jupyter-console" />
+          <option value="jupyterlab_widgets" />
+          <option value="lazy-loader" />
+          <option value="llvmlite" />
+          <option value="mpmath" />
+          <option value="narwhals" />
+          <option value="networkx" />
+          <option value="numba" />
+          <option value="opencv-python" />
+          <option value="scikit-image" />
+          <option value="scikit-learn" />
+          <option value="scipy" />
+          <option value="sympy" />
+          <option value="threadpoolctl" />
+          <option value="tifffile" />
+          <option value="torch" />
+          <option value="tqdm" />
+          <option value="widgetsnbextension" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
