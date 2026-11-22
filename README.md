@@ -12,4 +12,12 @@ Two light dependent resistors separated by a divider send resistance values to t
 3. Boilerplate Simulator
 
 
+### Notes:
+The boilerplate simulator is expecting sensor values via 
+
+    Serial.print(leftValue);
+    Serial.print(",");
+    Serial.println(rightValue);
+
+
 
