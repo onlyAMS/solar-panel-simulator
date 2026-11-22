@@ -13,11 +13,15 @@ Two light dependent resistors separated by a divider send resistance values to t
 
 
 ### Notes:
-The boilerplate simulator is expecting sensor values via 
+1. The boilerplate simulator is expecting sensor values via 
 
     Serial.print(leftValue);
     Serial.print(",");
     Serial.println(rightValue);
 
+For this implementation, a potentiometer is used as a variable resistor instead of the traditional 10k ohm resistor. That method may be applied though.
+Ideally the potentiometer should be turned to the middle.
+See wiring diagram below:
+![Wiring diagram](assets/Dual LDR Arduino Wiring Guide.png)
 
 
