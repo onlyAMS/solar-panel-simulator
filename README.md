@@ -73,6 +73,10 @@ Ensure that:
 
 Run the main Python application to start the simulation.
 
+## Demonstration
+
+https://github.com/user-attachments/assets/53e8c430-81fa-4d78-ae07-4b09508f5533
+
 ## Hardware Notes
 
 For this implementation, potentiometers are used as variable resistors instead of the traditional 10kΩ fixed resistors.
